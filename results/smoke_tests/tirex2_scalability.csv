@@ -1,0 +1,5 @@
+configuration,context_length,prediction_length,n_covariates,median_inference_seconds,peak_process_ram_gib
+C1,1024,128,1,0.3638,0.9787
+C1,1024,128,5,0.6,0.9787
+C2,2048,256,1,0.3476,0.9787
+C2,2048,256,5,0.5709,0.9787

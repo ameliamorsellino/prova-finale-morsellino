@@ -1,0 +1,10 @@
+model_id=theforecastingcompany/t0-gamma
+revision=fef67abad3eed4f227c7b536a6e8ee4e9ab1080d
+local_path=checkpoints/t0-gamma
+parameters=255614272
+device=cpu
+precision=float32
+python=3.14.7
+torch=2.11.0+cpu
+tfc-t0=0.6.1
+threads=14

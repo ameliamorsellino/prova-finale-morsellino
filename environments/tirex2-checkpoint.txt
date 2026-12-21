@@ -1,0 +1,8 @@
+Repository: NX-AI/TiRex-2
+Revision: 3526361
+Checkpoint: model.safetensors
+Device: CPU
+Threads: 14
+TORCH_COMPILE_DISABLE=1
+C1/C2: native configuration
+C3/C4: extended runtime configuration

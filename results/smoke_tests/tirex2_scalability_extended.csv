@@ -1,0 +1,9 @@
+configuration,context_length,prediction_length,n_covariates,runtime_context_length,runtime_future_length,model_input_width,mode,median_inference_seconds,peak_process_ram_gib
+C1,1024,128,1,2048,320,2368,native,0.3542,0.9792
+C1,1024,128,5,2048,320,2368,native,0.4589,0.9792
+C2,2048,256,1,2048,320,2368,native,0.2075,0.9792
+C2,2048,256,5,2048,320,2368,native,0.4643,0.9792
+C3,4096,384,1,4096,384,4480,extended,0.3926,0.9792
+C3,4096,384,5,4096,384,4480,extended,0.7733,0.9792
+C4,8192,512,1,8192,512,8704,extended,0.7553,0.9792
+C4,8192,512,5,8192,512,8704,extended,1.599,0.9792
