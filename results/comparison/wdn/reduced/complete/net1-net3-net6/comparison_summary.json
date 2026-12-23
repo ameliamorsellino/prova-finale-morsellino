@@ -1,0 +1,77 @@
+{
+  "mode": "reduced",
+  "scope": "complete",
+  "networks": [
+    "Net1",
+    "Net3",
+    "Net6"
+  ],
+  "input_evaluation_summary_sha256": {
+    "Net1": "e4eb341c066bac8c1e7fd7371a17ad21d743b4091dafc7339a5a96a9720cf10d",
+    "Net3": "92ff844d26af6b81a694dcffbf92b85f3d9f2cc8b1abcc429c2ccf5833f8b8b1",
+    "Net6": "2cf1af29be8994782f9116a7a6f53e878b13e6e0da0e14b47da341b15c86226f"
+  },
+  "metrics_sha256": "4ced59d2d90906fb350b6491be67e049840b3c53a689f3eb2e2905656baf0db1",
+  "evaluated_tasks_by_network": {
+    "Net1": 1042,
+    "Net3": 978,
+    "Net6": 1060
+  },
+  "matching_cell_fields": [
+    "variable",
+    "entity_type",
+    "selection_stratum",
+    "stratum_count",
+    "configuration",
+    "nominal_context_length",
+    "context_length",
+    "prediction_length",
+    "n_covariates",
+    "event_length",
+    "n_events",
+    "regime"
+  ],
+  "matched_pairs_per_network": 450,
+  "matched_tasks_per_network": 900,
+  "matching_policy": "intersection of complete Replay/Novel cells; remove duplicate many regimes",
+  "raw_support": "all valid evaluated tasks; not necessarily common across networks",
+  "limitations": [
+    "Target strata match variable/component/relative-centrality class, not physical identity.",
+    "Covariate factors, encoding and baseline dynamics may differ within matched cells.",
+    "Results are descriptive and cannot identify causal effects of topology.",
+    "Never treat smoke results as representative network performance."
+  ],
+  "output_sha256": {
+    "raw_overall_metrics.csv": "af2844b506186d9c4b8a0a8f9d91cbe635d94405949d1941e732b2f7432c965b",
+    "raw_scenario_metrics.csv": "b58b5110d2b3e886dfac5be35f9e9fb85277b55533a5c360ae53a4018793ae02",
+    "raw_covariate_metrics.csv": "d62997b82ac0e1ab5aacac13b55a41d3d921f59b6b93234e62f2cc0a6505603d",
+    "raw_configuration_metrics.csv": "689913ca66f231c2ccce167298d5e9f096790ac6916cb9c367bc6d5da0d1a5a9",
+    "raw_event_length_metrics.csv": "503ec1b2bb09d6ef605ec91e4776c62066f37130a8b6f4d1d1089cdedb4fbb3a",
+    "raw_history_events_metrics.csv": "1058f2fdc5b7be310c2b492ec7c5de8a84ab2a459de0ad32a6aef00d1f73e355",
+    "raw_regime_metrics.csv": "a11aace8eb99e51b6a217f244561be9aedc8ad0680d6edc564588582748cdce0",
+    "raw_target_metrics.csv": "8ae7feee0f5b61959a87d4107542f3aafe732652ec49b2a2cd828fe5ce6f764f",
+    "raw_variable_metrics.csv": "f9ddf9e4613671bce7e0477c306d15efdd7cc16d3a95ec2ed16141ce06d2d0de",
+    "raw_component_metrics.csv": "2c1f1da0992ff00fa5e6d8e336b31f6ed4e864c33cf120ea499f78cf671fc37f",
+    "raw_stratum_metrics.csv": "48739e7c14e932c2a1979647ac377b53d227edb2fdacdd32e4035297f31e2963",
+    "raw_configuration_covariate_metrics.csv": "9768bbe0fdb0ca134294cc01054bdbc74233b9ccc38d5ee0b5b03b5929d17863",
+    "raw_scenario_gap.csv": "8ae077f6ca5d035841bcda9a59edf565ad1cfd1cc7406c987e75a547dd9b32d9",
+    "raw_comparison.png": "e70af6ab131f16e999d642f5d09f9a312a50ddf4449b9d571d431c49f88c86cb",
+    "matching_audit.csv": "41095cf77599fb21199f1e601316831c1b85116c0c366b4bbf470b94784ff11f",
+    "matching_coverage.csv": "422378b45ce471140e9a2adc22718b442fe628713acf3770b3a5c02a0f00556f",
+    "matched_task_metrics.csv": "610f83ef2d3b0edefc75bd53ef542a26cceb344f21e19be802d713b47bb6e0ee",
+    "matched_overall_metrics.csv": "031f99d046240b12920b534dd1817e0f4ae0d3054bebea97a8c2577686715575",
+    "matched_scenario_metrics.csv": "3df43acd9f2bf290d0083c69639e0bd59f43094d6b6151a0b4e0705cd98ec0e1",
+    "matched_covariate_metrics.csv": "4da55cea9d486da4386a58470c6ada3b88ade2725b7489ceb3f410a4284bb1b2",
+    "matched_configuration_metrics.csv": "509e62d4057f6b5eaaaaf7230797d63849ce5abda59615c5088b8c1cec71c59c",
+    "matched_event_length_metrics.csv": "550d991a1d4a26ec6acf01f136764ec4624435676bee7956f09346e5a4a42d50",
+    "matched_history_events_metrics.csv": "b3b2d017e39c4a68203e61b5578d3d19d1227f17425c50e2bd0042dc56d64577",
+    "matched_regime_metrics.csv": "8bf39099a991c785f7881e26cda18476cda8af712c1d82b711b9bd9a1b641656",
+    "matched_variable_metrics.csv": "5a4ebcccc203917b326b9273161eef345d5b454adfbf95b4de098a7e93dc2d4a",
+    "matched_component_metrics.csv": "90c5206a4bac6a8605fc60d067ecbac676db0c184603c1c634d970a5ab2df4bc",
+    "matched_stratum_metrics.csv": "71a52e830f5638a2545bea8b69811369bb90f5de2ff4004c5b4c9f3596ae2317",
+    "matched_target_metrics.csv": "180b8b19da2e22f406a146bf81aeded04902cff397b1ce1c600d8f7d5df00b73",
+    "matched_configuration_covariate_metrics.csv": "97a5a34c55e12fa3a8a5fd4a94152c5b6dacf58469d333ca9da50192ff9d73c3",
+    "matched_scenario_gap.csv": "cb08820b9b28dd7fa0d596428f43d35a0070ee688b01317fb8100a587e609862",
+    "matched_comparison.png": "3e1b126624dfb98ea74c77cefd0d3b6cbe7a653744122d17429e3e76eb4924f3"
+  }
+}

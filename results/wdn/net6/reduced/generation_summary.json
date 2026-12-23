@@ -1,0 +1,16 @@
+{
+  "network": "Net6",
+  "mode": "reduced",
+  "expected_pairs": 576,
+  "processed_pairs": 576,
+  "accepted_pairs": 530,
+  "rejected_pairs": 46,
+  "accepted_tasks": 1060,
+  "rejected_tasks": 92,
+  "acceptance_rate": 0.9201388888888888,
+  "new_pairs": 576,
+  "skipped_pairs": 0,
+  "complete": true,
+  "interrupted": false,
+  "elapsed_seconds": 7.522648983998806
+}

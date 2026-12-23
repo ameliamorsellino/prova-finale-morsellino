@@ -1,0 +1,61 @@
+{
+  "network": "Net1",
+  "dataset_mode": "reduced",
+  "scope": "complete",
+  "complete": true,
+  "represents_complete_grid": true,
+  "manifest_tasks": 14492,
+  "grid_tasks": 1042,
+  "selected_tasks": 1042,
+  "evaluated_tasks": 1042,
+  "excluded_tasks": 0,
+  "task_model_rows": 4168,
+  "models": [
+    "t0",
+    "chronos2",
+    "tirex2",
+    "naive"
+  ],
+  "quantiles": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "metrics_sha256": "4ced59d2d90906fb350b6491be67e049840b3c53a689f3eb2e2905656baf0db1",
+  "evaluator_sha256": "e34124dd967e99cf65d6e4a9172aac0166ebfd89b2c8477352e3d98f42b8ef4c",
+  "inference_script_sha256": "95b8da099570b98e46393c779f51abebf07785d630b03daf4841ef08c6feb324",
+  "prediction_config_sha256": {
+    "t0": "13a231235a31c206a1b4a3d0a879fc1f5a893c36eb98cc0d24334857b2171f11",
+    "chronos2": "1a58f940db496d2123eaa125bd8e78f32dde51afff9ced60bd09708416d531b5",
+    "tirex2": "ab1a8e2769de299c3e5fec705ee6a90dd4d5e2eae31be0effbb9bb2894949500",
+    "naive": "b62f30f5dbd84002f91efb75f03539afc9e3ec9bbbf6178607ddaadcd56d919b"
+  },
+  "manifest_sha256": "74c5da866f04d857cdf7743187177df5eb1e8aecced4e91620f35ae7ccd84c22",
+  "target_selection_sha256": "e7a209aa52ab8a4d6b8b4f067037da50fb46a2fbb6cf8a391a0dc16fecaeaba0",
+  "dataset_metadata_sha256": null,
+  "numpy_version": "2.5.5",
+  "elapsed_seconds": 7.49460686600014,
+  "aggregation": "mean normalized per-task losses; geometric clipped relative error via original skill_score",
+  "output_sha256": {
+    "task_metrics.csv": "a32ae756d82192ab930e622f86d296cf7760d89a052220e76d09ebd97fa3be06",
+    "excluded_tasks.csv": "e6a279f885158b4170e9169825dc551194e175982794cde1dcfdcc0798eaa3c1",
+    "overall_metrics.csv": "daf9e52c6b19bcc9c28f62058f962d9e2abe08088969aa5fabbd2305915998dd",
+    "scenario_metrics.csv": "85a8f435a44f029b535b4e0ac80a0a4b768a239ef3e9d1a876301b309273b408",
+    "covariate_metrics.csv": "86e8d186af0999b252402a032ff64a921fa11d47a56eb3b32306c267973c7f13",
+    "configuration_metrics.csv": "44768a54ce784bbb2acb609aea71bb53e1c0d22b88627dde34e1a65d11e34d91",
+    "event_length_metrics.csv": "3c08e541efaa7495d7274ccb99c73b78b1b04afecb22f1db856d8856099b4079",
+    "history_events_metrics.csv": "abda7d9ebea3bc9dcb5a06316b2b886cb0573e055a9685e4c3a7928b18dca37f",
+    "regime_metrics.csv": "bd9cc1f9583395b30292188aaa5edb12f61fd35db646ed9823217666568b92c5",
+    "target_metrics.csv": "88b61785c589fb34d851bf2e2c20212d2187dabda5658e6511e5645d1582c9a0",
+    "variable_metrics.csv": "dd1a0ac289cfeb3c3e846697f7b02b8fafac2a3e310cf44383692d03e858abe9",
+    "component_metrics.csv": "6715ca3f7952690c0380f5adeb5cc83dd890a6ac80b87550846b86f8c7391eae",
+    "stratum_metrics.csv": "bd7dcb0dac87b6e2f191e27d1a57506fb7ff1aa0669e00f579f716bf66207d44",
+    "configuration_covariate_metrics.csv": "96a86ae0bc487bcc8727e8489a8c24ddf8d7456259642889220e1ee260a183c0"
+  }
+}

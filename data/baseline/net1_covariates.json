@@ -1,0 +1,182 @@
+{
+    "junction_10_base_demand": {
+        "base_value": 0.0,
+        "unit": "m3/s",
+        "shape": "step"
+    },
+    "junction_11_base_demand": {
+        "base_value": 0.00946352946,
+        "unit": "m3/s",
+        "shape": "step"
+    },
+    "junction_12_base_demand": {
+        "base_value": 0.00946352946,
+        "unit": "m3/s",
+        "shape": "step"
+    },
+    "junction_13_base_demand": {
+        "base_value": 0.00630901964,
+        "unit": "m3/s",
+        "shape": "step"
+    },
+    "junction_21_base_demand": {
+        "base_value": 0.00946352946,
+        "unit": "m3/s",
+        "shape": "step"
+    },
+    "junction_22_base_demand": {
+        "base_value": 0.01261803928,
+        "unit": "m3/s",
+        "shape": "step"
+    },
+    "junction_23_base_demand": {
+        "base_value": 0.00946352946,
+        "unit": "m3/s",
+        "shape": "step"
+    },
+    "junction_31_base_demand": {
+        "base_value": 0.00630901964,
+        "unit": "m3/s",
+        "shape": "step"
+    },
+    "junction_32_base_demand": {
+        "base_value": 0.00630901964,
+        "unit": "m3/s",
+        "shape": "step"
+    },
+    "reservoir_9_base_head": {
+        "base_value": 243.84,
+        "unit": "m",
+        "shape": "bell"
+    },
+    "tank_2_init_level": {
+        "base_value": 36.576,
+        "unit": "m",
+        "shape": "bell"
+    },
+    "pump_9_setting": {
+        "base_value": 1.0,
+        "unit": "dimensionless",
+        "shape": "bell"
+    },
+    "pipe_10_diameter": {
+        "base_value": 0.4572,
+        "unit": "m",
+        "shape": "step"
+    },
+    "pipe_10_roughness": {
+        "base_value": 100.0,
+        "unit": "dimensionless",
+        "shape": "step"
+    },
+    "pipe_11_diameter": {
+        "base_value": 0.35559999999999997,
+        "unit": "m",
+        "shape": "step"
+    },
+    "pipe_11_roughness": {
+        "base_value": 100.0,
+        "unit": "dimensionless",
+        "shape": "step"
+    },
+    "pipe_12_diameter": {
+        "base_value": 0.254,
+        "unit": "m",
+        "shape": "step"
+    },
+    "pipe_12_roughness": {
+        "base_value": 100.0,
+        "unit": "dimensionless",
+        "shape": "step"
+    },
+    "pipe_21_diameter": {
+        "base_value": 0.254,
+        "unit": "m",
+        "shape": "step"
+    },
+    "pipe_21_roughness": {
+        "base_value": 100.0,
+        "unit": "dimensionless",
+        "shape": "step"
+    },
+    "pipe_22_diameter": {
+        "base_value": 0.30479999999999996,
+        "unit": "m",
+        "shape": "step"
+    },
+    "pipe_22_roughness": {
+        "base_value": 100.0,
+        "unit": "dimensionless",
+        "shape": "step"
+    },
+    "pipe_31_diameter": {
+        "base_value": 0.15239999999999998,
+        "unit": "m",
+        "shape": "step"
+    },
+    "pipe_31_roughness": {
+        "base_value": 100.0,
+        "unit": "dimensionless",
+        "shape": "step"
+    },
+    "pipe_110_diameter": {
+        "base_value": 0.4572,
+        "unit": "m",
+        "shape": "step"
+    },
+    "pipe_110_roughness": {
+        "base_value": 100.0,
+        "unit": "dimensionless",
+        "shape": "step"
+    },
+    "pipe_111_diameter": {
+        "base_value": 0.254,
+        "unit": "m",
+        "shape": "step"
+    },
+    "pipe_111_roughness": {
+        "base_value": 100.0,
+        "unit": "dimensionless",
+        "shape": "step"
+    },
+    "pipe_112_diameter": {
+        "base_value": 0.30479999999999996,
+        "unit": "m",
+        "shape": "step"
+    },
+    "pipe_112_roughness": {
+        "base_value": 100.0,
+        "unit": "dimensionless",
+        "shape": "step"
+    },
+    "pipe_113_diameter": {
+        "base_value": 0.2032,
+        "unit": "m",
+        "shape": "step"
+    },
+    "pipe_113_roughness": {
+        "base_value": 100.0,
+        "unit": "dimensionless",
+        "shape": "step"
+    },
+    "pipe_121_diameter": {
+        "base_value": 0.2032,
+        "unit": "m",
+        "shape": "step"
+    },
+    "pipe_121_roughness": {
+        "base_value": 100.0,
+        "unit": "dimensionless",
+        "shape": "step"
+    },
+    "pipe_122_diameter": {
+        "base_value": 0.15239999999999998,
+        "unit": "m",
+        "shape": "step"
+    },
+    "pipe_122_roughness": {
+        "base_value": 100.0,
+        "unit": "dimensionless",
+        "shape": "step"
+    }
+}

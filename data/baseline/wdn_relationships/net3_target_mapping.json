@@ -1,0 +1,1682 @@
+{
+  "pressure_10": {
+    "covariate": "junction_10_base_demand",
+    "a": 0.09,
+    "c": 1.0
+  },
+  "pressure_15": {
+    "covariate": "junction_15_base_demand",
+    "a": 0.09,
+    "c": 1.25
+  },
+  "pressure_20": {
+    "covariate": "junction_20_base_demand",
+    "a": 0.09,
+    "c": 1.0
+  },
+  "pressure_35": {
+    "covariate": "junction_35_base_demand",
+    "a": 0.09,
+    "c": 1.25
+  },
+  "pressure_40": {
+    "covariate": "junction_40_base_demand",
+    "a": 0.09,
+    "c": 1.0
+  },
+  "pressure_50": {
+    "covariate": "junction_50_base_demand",
+    "a": 0.09,
+    "c": 1.0
+  },
+  "pressure_60": {
+    "covariate": "junction_60_base_demand",
+    "a": 0.09,
+    "c": 1.0
+  },
+  "pressure_601": {
+    "covariate": "junction_601_base_demand",
+    "a": 0.09,
+    "c": 1.05
+  },
+  "pressure_61": {
+    "covariate": "junction_61_base_demand",
+    "a": 0.09,
+    "c": 1.05
+  },
+  "pressure_101": {
+    "covariate": "junction_101_base_demand",
+    "a": 0.09,
+    "c": 1.05
+  },
+  "pressure_103": {
+    "covariate": "junction_103_base_demand",
+    "a": 0.09,
+    "c": 1.15
+  },
+  "pressure_105": {
+    "covariate": "junction_105_base_demand",
+    "a": 0.09,
+    "c": 1.25
+  },
+  "pressure_107": {
+    "covariate": "junction_107_base_demand",
+    "a": 0.09,
+    "c": 1.35
+  },
+  "pressure_109": {
+    "covariate": "junction_109_base_demand",
+    "a": 0.09,
+    "c": 1.45
+  },
+  "pressure_111": {
+    "covariate": "junction_111_base_demand",
+    "a": 0.09,
+    "c": 1.05
+  },
+  "pressure_113": {
+    "covariate": "junction_113_base_demand",
+    "a": 0.09,
+    "c": 1.15
+  },
+  "pressure_115": {
+    "covariate": "junction_115_base_demand",
+    "a": 0.09,
+    "c": 1.25
+  },
+  "pressure_117": {
+    "covariate": "junction_117_base_demand",
+    "a": 0.09,
+    "c": 1.35
+  },
+  "pressure_119": {
+    "covariate": "junction_119_base_demand",
+    "a": 0.09,
+    "c": 1.45
+  },
+  "pressure_120": {
+    "covariate": "junction_120_base_demand",
+    "a": 0.09,
+    "c": 1.0
+  },
+  "pressure_121": {
+    "covariate": "junction_121_base_demand",
+    "a": 0.09,
+    "c": 1.05
+  },
+  "pressure_123": {
+    "covariate": "junction_123_base_demand",
+    "a": 0.09,
+    "c": 1.15
+  },
+  "pressure_125": {
+    "covariate": "junction_125_base_demand",
+    "a": 0.09,
+    "c": 1.25
+  },
+  "pressure_127": {
+    "covariate": "junction_127_base_demand",
+    "a": 0.09,
+    "c": 1.35
+  },
+  "pressure_129": {
+    "covariate": "junction_129_base_demand",
+    "a": 0.09,
+    "c": 1.45
+  },
+  "pressure_131": {
+    "covariate": "junction_131_base_demand",
+    "a": 0.09,
+    "c": 1.05
+  },
+  "pressure_139": {
+    "covariate": "junction_139_base_demand",
+    "a": 0.09,
+    "c": 1.45
+  },
+  "pressure_141": {
+    "covariate": "junction_141_base_demand",
+    "a": 0.09,
+    "c": 1.05
+  },
+  "pressure_143": {
+    "covariate": "junction_143_base_demand",
+    "a": 0.09,
+    "c": 1.15
+  },
+  "pressure_145": {
+    "covariate": "junction_145_base_demand",
+    "a": 0.09,
+    "c": 1.25
+  },
+  "pressure_147": {
+    "covariate": "junction_147_base_demand",
+    "a": 0.09,
+    "c": 1.35
+  },
+  "pressure_149": {
+    "covariate": "junction_149_base_demand",
+    "a": 0.09,
+    "c": 1.45
+  },
+  "pressure_151": {
+    "covariate": "junction_151_base_demand",
+    "a": 0.09,
+    "c": 1.05
+  },
+  "pressure_153": {
+    "covariate": "junction_153_base_demand",
+    "a": 0.09,
+    "c": 1.15
+  },
+  "pressure_157": {
+    "covariate": "junction_157_base_demand",
+    "a": 0.09,
+    "c": 1.35
+  },
+  "pressure_159": {
+    "covariate": "junction_159_base_demand",
+    "a": 0.09,
+    "c": 1.45
+  },
+  "pressure_161": {
+    "covariate": "junction_161_base_demand",
+    "a": 0.09,
+    "c": 1.05
+  },
+  "pressure_163": {
+    "covariate": "junction_163_base_demand",
+    "a": 0.09,
+    "c": 1.15
+  },
+  "pressure_164": {
+    "covariate": "junction_164_base_demand",
+    "a": 0.09,
+    "c": 1.2
+  },
+  "pressure_166": {
+    "covariate": "junction_166_base_demand",
+    "a": 0.09,
+    "c": 1.3
+  },
+  "pressure_167": {
+    "covariate": "junction_167_base_demand",
+    "a": 0.09,
+    "c": 1.35
+  },
+  "pressure_169": {
+    "covariate": "junction_169_base_demand",
+    "a": 0.09,
+    "c": 1.45
+  },
+  "pressure_171": {
+    "covariate": "junction_171_base_demand",
+    "a": 0.09,
+    "c": 1.05
+  },
+  "pressure_173": {
+    "covariate": "junction_173_base_demand",
+    "a": 0.09,
+    "c": 1.15
+  },
+  "pressure_177": {
+    "covariate": "junction_177_base_demand",
+    "a": 0.09,
+    "c": 1.35
+  },
+  "pressure_179": {
+    "covariate": "junction_179_base_demand",
+    "a": 0.09,
+    "c": 1.45
+  },
+  "pressure_181": {
+    "covariate": "junction_181_base_demand",
+    "a": 0.09,
+    "c": 1.05
+  },
+  "pressure_183": {
+    "covariate": "junction_183_base_demand",
+    "a": 0.09,
+    "c": 1.15
+  },
+  "pressure_184": {
+    "covariate": "junction_184_base_demand",
+    "a": 0.09,
+    "c": 1.2
+  },
+  "pressure_185": {
+    "covariate": "junction_185_base_demand",
+    "a": 0.09,
+    "c": 1.25
+  },
+  "pressure_187": {
+    "covariate": "junction_187_base_demand",
+    "a": 0.09,
+    "c": 1.35
+  },
+  "pressure_189": {
+    "covariate": "junction_189_base_demand",
+    "a": 0.09,
+    "c": 1.45
+  },
+  "pressure_191": {
+    "covariate": "junction_191_base_demand",
+    "a": 0.09,
+    "c": 1.05
+  },
+  "pressure_193": {
+    "covariate": "junction_193_base_demand",
+    "a": 0.09,
+    "c": 1.15
+  },
+  "pressure_195": {
+    "covariate": "junction_195_base_demand",
+    "a": 0.09,
+    "c": 1.25
+  },
+  "pressure_197": {
+    "covariate": "junction_197_base_demand",
+    "a": 0.09,
+    "c": 1.35
+  },
+  "pressure_199": {
+    "covariate": "junction_199_base_demand",
+    "a": 0.09,
+    "c": 1.45
+  },
+  "pressure_201": {
+    "covariate": "junction_201_base_demand",
+    "a": 0.09,
+    "c": 1.05
+  },
+  "pressure_203": {
+    "covariate": "junction_203_base_demand",
+    "a": 0.09,
+    "c": 1.15
+  },
+  "pressure_204": {
+    "covariate": "junction_204_base_demand",
+    "a": 0.09,
+    "c": 1.2
+  },
+  "pressure_205": {
+    "covariate": "junction_205_base_demand",
+    "a": 0.09,
+    "c": 1.25
+  },
+  "pressure_206": {
+    "covariate": "junction_206_base_demand",
+    "a": 0.09,
+    "c": 1.3
+  },
+  "pressure_207": {
+    "covariate": "junction_207_base_demand",
+    "a": 0.09,
+    "c": 1.35
+  },
+  "pressure_208": {
+    "covariate": "junction_208_base_demand",
+    "a": 0.09,
+    "c": 1.4
+  },
+  "pressure_209": {
+    "covariate": "junction_209_base_demand",
+    "a": 0.09,
+    "c": 1.45
+  },
+  "pressure_211": {
+    "covariate": "junction_211_base_demand",
+    "a": 0.09,
+    "c": 1.05
+  },
+  "pressure_213": {
+    "covariate": "junction_213_base_demand",
+    "a": 0.09,
+    "c": 1.15
+  },
+  "pressure_215": {
+    "covariate": "junction_215_base_demand",
+    "a": 0.09,
+    "c": 1.25
+  },
+  "pressure_217": {
+    "covariate": "junction_217_base_demand",
+    "a": 0.09,
+    "c": 1.35
+  },
+  "pressure_219": {
+    "covariate": "junction_219_base_demand",
+    "a": 0.09,
+    "c": 1.45
+  },
+  "pressure_225": {
+    "covariate": "junction_225_base_demand",
+    "a": 0.09,
+    "c": 1.25
+  },
+  "pressure_229": {
+    "covariate": "junction_229_base_demand",
+    "a": 0.09,
+    "c": 1.45
+  },
+  "pressure_231": {
+    "covariate": "junction_231_base_demand",
+    "a": 0.09,
+    "c": 1.05
+  },
+  "pressure_237": {
+    "covariate": "junction_237_base_demand",
+    "a": 0.09,
+    "c": 1.35
+  },
+  "pressure_239": {
+    "covariate": "junction_239_base_demand",
+    "a": 0.09,
+    "c": 1.45
+  },
+  "pressure_241": {
+    "covariate": "junction_241_base_demand",
+    "a": 0.09,
+    "c": 1.05
+  },
+  "pressure_243": {
+    "covariate": "junction_243_base_demand",
+    "a": 0.09,
+    "c": 1.15
+  },
+  "pressure_247": {
+    "covariate": "junction_247_base_demand",
+    "a": 0.09,
+    "c": 1.35
+  },
+  "pressure_249": {
+    "covariate": "junction_249_base_demand",
+    "a": 0.09,
+    "c": 1.45
+  },
+  "pressure_251": {
+    "covariate": "junction_251_base_demand",
+    "a": 0.09,
+    "c": 1.05
+  },
+  "pressure_253": {
+    "covariate": "junction_253_base_demand",
+    "a": 0.09,
+    "c": 1.15
+  },
+  "pressure_255": {
+    "covariate": "junction_255_base_demand",
+    "a": 0.09,
+    "c": 1.25
+  },
+  "pressure_257": {
+    "covariate": "junction_257_base_demand",
+    "a": 0.09,
+    "c": 1.35
+  },
+  "pressure_259": {
+    "covariate": "junction_259_base_demand",
+    "a": 0.09,
+    "c": 1.45
+  },
+  "pressure_261": {
+    "covariate": "junction_261_base_demand",
+    "a": 0.09,
+    "c": 1.05
+  },
+  "pressure_263": {
+    "covariate": "junction_263_base_demand",
+    "a": 0.09,
+    "c": 1.15
+  },
+  "pressure_265": {
+    "covariate": "junction_265_base_demand",
+    "a": 0.09,
+    "c": 1.25
+  },
+  "pressure_267": {
+    "covariate": "junction_267_base_demand",
+    "a": 0.09,
+    "c": 1.35
+  },
+  "pressure_269": {
+    "covariate": "junction_269_base_demand",
+    "a": 0.09,
+    "c": 1.45
+  },
+  "pressure_271": {
+    "covariate": "junction_271_base_demand",
+    "a": 0.09,
+    "c": 1.05
+  },
+  "pressure_273": {
+    "covariate": "junction_273_base_demand",
+    "a": 0.09,
+    "c": 1.15
+  },
+  "pressure_275": {
+    "covariate": "junction_275_base_demand",
+    "a": 0.09,
+    "c": 1.25
+  },
+  "pressure_1": {
+    "covariate": "tank_1_init_level",
+    "a": 0.09,
+    "c": 1.0
+  },
+  "pressure_2": {
+    "covariate": "tank_2_init_level",
+    "a": 0.09,
+    "c": 1.0
+  },
+  "pressure_3": {
+    "covariate": "tank_3_init_level",
+    "a": 0.09,
+    "c": 1.0
+  },
+  "demand_River": {
+    "covariate": "reservoir_River_base_head",
+    "a": 0.09,
+    "c": 1.0
+  },
+  "demand_Lake": {
+    "covariate": "reservoir_Lake_base_head",
+    "a": 0.09,
+    "c": 1.0
+  },
+  "demand_1": {
+    "covariate": "tank_1_init_level",
+    "a": 0.09,
+    "c": 1.0
+  },
+  "demand_2": {
+    "covariate": "tank_2_init_level",
+    "a": 0.09,
+    "c": 1.0
+  },
+  "demand_3": {
+    "covariate": "tank_3_init_level",
+    "a": 0.09,
+    "c": 1.0
+  },
+  "flowrate_20": {
+    "covariate": "pipe_20_diameter",
+    "a": 0.09,
+    "c": 1.0
+  },
+  "flowrate_40": {
+    "covariate": "pipe_40_diameter",
+    "a": 0.09,
+    "c": 1.0
+  },
+  "flowrate_50": {
+    "covariate": "pipe_50_diameter",
+    "a": 0.09,
+    "c": 1.0
+  },
+  "flowrate_60": {
+    "covariate": "pipe_60_diameter",
+    "a": 0.09,
+    "c": 1.0
+  },
+  "flowrate_101": {
+    "covariate": "pipe_101_diameter",
+    "a": 0.09,
+    "c": 1.1
+  },
+  "flowrate_103": {
+    "covariate": "pipe_103_diameter",
+    "a": 0.09,
+    "c": 1.3
+  },
+  "flowrate_105": {
+    "covariate": "pipe_105_diameter",
+    "a": 0.09,
+    "c": 1.5
+  },
+  "flowrate_107": {
+    "covariate": "pipe_107_diameter",
+    "a": 0.09,
+    "c": 1.7000000000000002
+  },
+  "flowrate_109": {
+    "covariate": "pipe_109_diameter",
+    "a": 0.09,
+    "c": 1.9
+  },
+  "flowrate_111": {
+    "covariate": "pipe_111_diameter",
+    "a": 0.09,
+    "c": 1.1
+  },
+  "flowrate_112": {
+    "covariate": "pipe_112_diameter",
+    "a": 0.09,
+    "c": 1.2
+  },
+  "flowrate_113": {
+    "covariate": "pipe_113_diameter",
+    "a": 0.09,
+    "c": 1.3
+  },
+  "flowrate_114": {
+    "covariate": "pipe_114_diameter",
+    "a": 0.09,
+    "c": 1.4
+  },
+  "flowrate_115": {
+    "covariate": "pipe_115_diameter",
+    "a": 0.09,
+    "c": 1.5
+  },
+  "flowrate_116": {
+    "covariate": "pipe_116_diameter",
+    "a": 0.09,
+    "c": 1.6
+  },
+  "flowrate_117": {
+    "covariate": "pipe_117_diameter",
+    "a": 0.09,
+    "c": 1.7000000000000002
+  },
+  "flowrate_119": {
+    "covariate": "pipe_119_diameter",
+    "a": 0.09,
+    "c": 1.9
+  },
+  "flowrate_120": {
+    "covariate": "pipe_120_diameter",
+    "a": 0.09,
+    "c": 1.0
+  },
+  "flowrate_121": {
+    "covariate": "pipe_121_diameter",
+    "a": 0.09,
+    "c": 1.1
+  },
+  "flowrate_122": {
+    "covariate": "pipe_122_diameter",
+    "a": 0.09,
+    "c": 1.2
+  },
+  "flowrate_123": {
+    "covariate": "pipe_123_diameter",
+    "a": 0.09,
+    "c": 1.3
+  },
+  "flowrate_125": {
+    "covariate": "pipe_125_diameter",
+    "a": 0.09,
+    "c": 1.5
+  },
+  "flowrate_129": {
+    "covariate": "pipe_129_diameter",
+    "a": 0.09,
+    "c": 1.9
+  },
+  "flowrate_131": {
+    "covariate": "pipe_131_diameter",
+    "a": 0.09,
+    "c": 1.1
+  },
+  "flowrate_133": {
+    "covariate": "pipe_133_diameter",
+    "a": 0.09,
+    "c": 1.3
+  },
+  "flowrate_135": {
+    "covariate": "pipe_135_diameter",
+    "a": 0.09,
+    "c": 1.5
+  },
+  "flowrate_137": {
+    "covariate": "pipe_137_diameter",
+    "a": 0.09,
+    "c": 1.7000000000000002
+  },
+  "flowrate_145": {
+    "covariate": "pipe_145_diameter",
+    "a": 0.09,
+    "c": 1.5
+  },
+  "flowrate_147": {
+    "covariate": "pipe_147_diameter",
+    "a": 0.09,
+    "c": 1.7000000000000002
+  },
+  "flowrate_149": {
+    "covariate": "pipe_149_diameter",
+    "a": 0.09,
+    "c": 1.9
+  },
+  "flowrate_151": {
+    "covariate": "pipe_151_diameter",
+    "a": 0.09,
+    "c": 1.1
+  },
+  "flowrate_153": {
+    "covariate": "pipe_153_diameter",
+    "a": 0.09,
+    "c": 1.3
+  },
+  "flowrate_155": {
+    "covariate": "pipe_155_diameter",
+    "a": 0.09,
+    "c": 1.5
+  },
+  "flowrate_159": {
+    "covariate": "pipe_159_diameter",
+    "a": 0.09,
+    "c": 1.9
+  },
+  "flowrate_161": {
+    "covariate": "pipe_161_diameter",
+    "a": 0.09,
+    "c": 1.1
+  },
+  "flowrate_163": {
+    "covariate": "pipe_163_diameter",
+    "a": 0.09,
+    "c": 1.3
+  },
+  "flowrate_169": {
+    "covariate": "pipe_169_diameter",
+    "a": 0.09,
+    "c": 1.9
+  },
+  "flowrate_171": {
+    "covariate": "pipe_171_diameter",
+    "a": 0.09,
+    "c": 1.1
+  },
+  "flowrate_173": {
+    "covariate": "pipe_173_diameter",
+    "a": 0.09,
+    "c": 1.3
+  },
+  "flowrate_175": {
+    "covariate": "pipe_175_diameter",
+    "a": 0.09,
+    "c": 1.5
+  },
+  "flowrate_177": {
+    "covariate": "pipe_177_diameter",
+    "a": 0.09,
+    "c": 1.7000000000000002
+  },
+  "flowrate_179": {
+    "covariate": "pipe_179_diameter",
+    "a": 0.09,
+    "c": 1.9
+  },
+  "flowrate_180": {
+    "covariate": "pipe_180_diameter",
+    "a": 0.09,
+    "c": 1.0
+  },
+  "flowrate_181": {
+    "covariate": "pipe_181_diameter",
+    "a": 0.09,
+    "c": 1.1
+  },
+  "flowrate_183": {
+    "covariate": "pipe_183_diameter",
+    "a": 0.09,
+    "c": 1.3
+  },
+  "flowrate_185": {
+    "covariate": "pipe_185_diameter",
+    "a": 0.09,
+    "c": 1.5
+  },
+  "flowrate_186": {
+    "covariate": "pipe_186_diameter",
+    "a": 0.09,
+    "c": 1.6
+  },
+  "flowrate_187": {
+    "covariate": "pipe_187_diameter",
+    "a": 0.09,
+    "c": 1.7000000000000002
+  },
+  "flowrate_189": {
+    "covariate": "pipe_189_diameter",
+    "a": 0.09,
+    "c": 1.9
+  },
+  "flowrate_191": {
+    "covariate": "pipe_191_diameter",
+    "a": 0.09,
+    "c": 1.1
+  },
+  "flowrate_193": {
+    "covariate": "pipe_193_diameter",
+    "a": 0.09,
+    "c": 1.3
+  },
+  "flowrate_195": {
+    "covariate": "pipe_195_diameter",
+    "a": 0.09,
+    "c": 1.5
+  },
+  "flowrate_197": {
+    "covariate": "pipe_197_diameter",
+    "a": 0.09,
+    "c": 1.7000000000000002
+  },
+  "flowrate_199": {
+    "covariate": "pipe_199_diameter",
+    "a": 0.09,
+    "c": 1.9
+  },
+  "flowrate_201": {
+    "covariate": "pipe_201_diameter",
+    "a": 0.09,
+    "c": 1.1
+  },
+  "flowrate_202": {
+    "covariate": "pipe_202_diameter",
+    "a": 0.09,
+    "c": 1.2
+  },
+  "flowrate_203": {
+    "covariate": "pipe_203_diameter",
+    "a": 0.09,
+    "c": 1.3
+  },
+  "flowrate_204": {
+    "covariate": "pipe_204_diameter",
+    "a": 0.09,
+    "c": 1.4
+  },
+  "flowrate_205": {
+    "covariate": "pipe_205_diameter",
+    "a": 0.09,
+    "c": 1.5
+  },
+  "flowrate_207": {
+    "covariate": "pipe_207_diameter",
+    "a": 0.09,
+    "c": 1.7000000000000002
+  },
+  "flowrate_209": {
+    "covariate": "pipe_209_diameter",
+    "a": 0.09,
+    "c": 1.9
+  },
+  "flowrate_211": {
+    "covariate": "pipe_211_diameter",
+    "a": 0.09,
+    "c": 1.1
+  },
+  "flowrate_213": {
+    "covariate": "pipe_213_diameter",
+    "a": 0.09,
+    "c": 1.3
+  },
+  "flowrate_215": {
+    "covariate": "pipe_215_diameter",
+    "a": 0.09,
+    "c": 1.5
+  },
+  "flowrate_217": {
+    "covariate": "pipe_217_diameter",
+    "a": 0.09,
+    "c": 1.7000000000000002
+  },
+  "flowrate_219": {
+    "covariate": "pipe_219_diameter",
+    "a": 0.09,
+    "c": 1.9
+  },
+  "flowrate_221": {
+    "covariate": "pipe_221_diameter",
+    "a": 0.09,
+    "c": 1.1
+  },
+  "flowrate_223": {
+    "covariate": "pipe_223_diameter",
+    "a": 0.09,
+    "c": 1.3
+  },
+  "flowrate_225": {
+    "covariate": "pipe_225_diameter",
+    "a": 0.09,
+    "c": 1.5
+  },
+  "flowrate_229": {
+    "covariate": "pipe_229_diameter",
+    "a": 0.09,
+    "c": 1.9
+  },
+  "flowrate_231": {
+    "covariate": "pipe_231_diameter",
+    "a": 0.09,
+    "c": 1.1
+  },
+  "flowrate_233": {
+    "covariate": "pipe_233_diameter",
+    "a": 0.09,
+    "c": 1.3
+  },
+  "flowrate_235": {
+    "covariate": "pipe_235_diameter",
+    "a": 0.09,
+    "c": 1.5
+  },
+  "flowrate_237": {
+    "covariate": "pipe_237_diameter",
+    "a": 0.09,
+    "c": 1.7000000000000002
+  },
+  "flowrate_238": {
+    "covariate": "pipe_238_diameter",
+    "a": 0.09,
+    "c": 1.8
+  },
+  "flowrate_239": {
+    "covariate": "pipe_239_diameter",
+    "a": 0.09,
+    "c": 1.9
+  },
+  "flowrate_240": {
+    "covariate": "pipe_240_diameter",
+    "a": 0.09,
+    "c": 1.0
+  },
+  "flowrate_241": {
+    "covariate": "pipe_241_diameter",
+    "a": 0.09,
+    "c": 1.1
+  },
+  "flowrate_243": {
+    "covariate": "pipe_243_diameter",
+    "a": 0.09,
+    "c": 1.3
+  },
+  "flowrate_245": {
+    "covariate": "pipe_245_diameter",
+    "a": 0.09,
+    "c": 1.5
+  },
+  "flowrate_247": {
+    "covariate": "pipe_247_diameter",
+    "a": 0.09,
+    "c": 1.7000000000000002
+  },
+  "flowrate_249": {
+    "covariate": "pipe_249_diameter",
+    "a": 0.09,
+    "c": 1.9
+  },
+  "flowrate_251": {
+    "covariate": "pipe_251_diameter",
+    "a": 0.09,
+    "c": 1.1
+  },
+  "flowrate_257": {
+    "covariate": "pipe_257_diameter",
+    "a": 0.09,
+    "c": 1.7000000000000002
+  },
+  "flowrate_261": {
+    "covariate": "pipe_261_diameter",
+    "a": 0.09,
+    "c": 1.1
+  },
+  "flowrate_263": {
+    "covariate": "pipe_263_diameter",
+    "a": 0.09,
+    "c": 1.3
+  },
+  "flowrate_269": {
+    "covariate": "pipe_269_diameter",
+    "a": 0.09,
+    "c": 1.9
+  },
+  "flowrate_271": {
+    "covariate": "pipe_271_diameter",
+    "a": 0.09,
+    "c": 1.1
+  },
+  "flowrate_273": {
+    "covariate": "pipe_273_diameter",
+    "a": 0.09,
+    "c": 1.3
+  },
+  "flowrate_275": {
+    "covariate": "pipe_275_diameter",
+    "a": 0.09,
+    "c": 1.5
+  },
+  "flowrate_277": {
+    "covariate": "pipe_277_diameter",
+    "a": 0.09,
+    "c": 1.7000000000000002
+  },
+  "flowrate_281": {
+    "covariate": "pipe_281_diameter",
+    "a": 0.09,
+    "c": 1.1
+  },
+  "flowrate_283": {
+    "covariate": "pipe_283_diameter",
+    "a": 0.09,
+    "c": 1.3
+  },
+  "flowrate_285": {
+    "covariate": "pipe_285_diameter",
+    "a": 0.09,
+    "c": 1.5
+  },
+  "flowrate_287": {
+    "covariate": "pipe_287_diameter",
+    "a": 0.09,
+    "c": 1.7000000000000002
+  },
+  "flowrate_289": {
+    "covariate": "pipe_289_diameter",
+    "a": 0.09,
+    "c": 1.9
+  },
+  "flowrate_291": {
+    "covariate": "pipe_291_diameter",
+    "a": 0.09,
+    "c": 1.1
+  },
+  "flowrate_293": {
+    "covariate": "pipe_293_diameter",
+    "a": 0.09,
+    "c": 1.3
+  },
+  "flowrate_295": {
+    "covariate": "pipe_295_diameter",
+    "a": 0.09,
+    "c": 1.5
+  },
+  "flowrate_297": {
+    "covariate": "pipe_297_diameter",
+    "a": 0.09,
+    "c": 1.7000000000000002
+  },
+  "flowrate_299": {
+    "covariate": "pipe_299_diameter",
+    "a": 0.09,
+    "c": 1.9
+  },
+  "flowrate_301": {
+    "covariate": "pipe_301_diameter",
+    "a": 0.09,
+    "c": 1.1
+  },
+  "flowrate_303": {
+    "covariate": "pipe_303_diameter",
+    "a": 0.09,
+    "c": 1.3
+  },
+  "flowrate_305": {
+    "covariate": "pipe_305_diameter",
+    "a": 0.09,
+    "c": 1.5
+  },
+  "flowrate_307": {
+    "covariate": "pipe_307_diameter",
+    "a": 0.09,
+    "c": 1.7000000000000002
+  },
+  "flowrate_309": {
+    "covariate": "pipe_309_diameter",
+    "a": 0.09,
+    "c": 1.9
+  },
+  "flowrate_311": {
+    "covariate": "pipe_311_diameter",
+    "a": 0.09,
+    "c": 1.1
+  },
+  "flowrate_313": {
+    "covariate": "pipe_313_diameter",
+    "a": 0.09,
+    "c": 1.3
+  },
+  "flowrate_315": {
+    "covariate": "pipe_315_diameter",
+    "a": 0.09,
+    "c": 1.5
+  },
+  "flowrate_317": {
+    "covariate": "pipe_317_diameter",
+    "a": 0.09,
+    "c": 1.7000000000000002
+  },
+  "flowrate_319": {
+    "covariate": "pipe_319_diameter",
+    "a": 0.09,
+    "c": 1.9
+  },
+  "flowrate_321": {
+    "covariate": "pipe_321_diameter",
+    "a": 0.09,
+    "c": 1.1
+  },
+  "flowrate_323": {
+    "covariate": "pipe_323_diameter",
+    "a": 0.09,
+    "c": 1.3
+  },
+  "flowrate_325": {
+    "covariate": "pipe_325_diameter",
+    "a": 0.09,
+    "c": 1.5
+  },
+  "flowrate_329": {
+    "covariate": "pipe_329_diameter",
+    "a": 0.09,
+    "c": 1.9
+  },
+  "flowrate_330": {
+    "covariate": "pipe_330_diameter",
+    "a": 0.09,
+    "c": 1.0
+  },
+  "flowrate_333": {
+    "covariate": "pipe_333_diameter",
+    "a": 0.09,
+    "c": 1.3
+  },
+  "flowrate_10": {
+    "covariate": "pump_10_setting",
+    "a": 0.09,
+    "c": 1.0
+  },
+  "flowrate_335": {
+    "covariate": "pump_335_setting",
+    "a": 0.09,
+    "c": 1.0
+  },
+  "velocity_20": {
+    "covariate": "pipe_20_roughness",
+    "a": 0.1,
+    "c": 1.0
+  },
+  "velocity_40": {
+    "covariate": "pipe_40_roughness",
+    "a": 0.1,
+    "c": 1.0
+  },
+  "velocity_50": {
+    "covariate": "pipe_50_roughness",
+    "a": 0.1,
+    "c": 1.0
+  },
+  "velocity_60": {
+    "covariate": "pipe_60_roughness",
+    "a": 0.1,
+    "c": 1.0
+  },
+  "velocity_101": {
+    "covariate": "pipe_101_roughness",
+    "a": 0.1,
+    "c": 1.02
+  },
+  "velocity_103": {
+    "covariate": "pipe_103_roughness",
+    "a": 0.1,
+    "c": 1.06
+  },
+  "velocity_105": {
+    "covariate": "pipe_105_roughness",
+    "a": 0.1,
+    "c": 1.1
+  },
+  "velocity_107": {
+    "covariate": "pipe_107_roughness",
+    "a": 0.1,
+    "c": 1.1400000000000001
+  },
+  "velocity_109": {
+    "covariate": "pipe_109_roughness",
+    "a": 0.1,
+    "c": 1.18
+  },
+  "velocity_111": {
+    "covariate": "pipe_111_roughness",
+    "a": 0.1,
+    "c": 1.02
+  },
+  "velocity_112": {
+    "covariate": "pipe_112_roughness",
+    "a": 0.1,
+    "c": 1.04
+  },
+  "velocity_113": {
+    "covariate": "pipe_113_roughness",
+    "a": 0.1,
+    "c": 1.06
+  },
+  "velocity_114": {
+    "covariate": "pipe_114_roughness",
+    "a": 0.1,
+    "c": 1.08
+  },
+  "velocity_115": {
+    "covariate": "pipe_115_roughness",
+    "a": 0.1,
+    "c": 1.1
+  },
+  "velocity_116": {
+    "covariate": "pipe_116_roughness",
+    "a": 0.1,
+    "c": 1.12
+  },
+  "velocity_117": {
+    "covariate": "pipe_117_roughness",
+    "a": 0.1,
+    "c": 1.1400000000000001
+  },
+  "velocity_119": {
+    "covariate": "pipe_119_roughness",
+    "a": 0.1,
+    "c": 1.18
+  },
+  "velocity_120": {
+    "covariate": "pipe_120_roughness",
+    "a": 0.1,
+    "c": 1.0
+  },
+  "velocity_121": {
+    "covariate": "pipe_121_roughness",
+    "a": 0.1,
+    "c": 1.02
+  },
+  "velocity_122": {
+    "covariate": "pipe_122_roughness",
+    "a": 0.1,
+    "c": 1.04
+  },
+  "velocity_123": {
+    "covariate": "pipe_123_roughness",
+    "a": 0.1,
+    "c": 1.06
+  },
+  "velocity_125": {
+    "covariate": "pipe_125_roughness",
+    "a": 0.1,
+    "c": 1.1
+  },
+  "velocity_129": {
+    "covariate": "pipe_129_roughness",
+    "a": 0.1,
+    "c": 1.18
+  },
+  "velocity_131": {
+    "covariate": "pipe_131_roughness",
+    "a": 0.1,
+    "c": 1.02
+  },
+  "velocity_133": {
+    "covariate": "pipe_133_roughness",
+    "a": 0.1,
+    "c": 1.06
+  },
+  "velocity_135": {
+    "covariate": "pipe_135_roughness",
+    "a": 0.1,
+    "c": 1.1
+  },
+  "velocity_137": {
+    "covariate": "pipe_137_roughness",
+    "a": 0.1,
+    "c": 1.1400000000000001
+  },
+  "velocity_145": {
+    "covariate": "pipe_145_roughness",
+    "a": 0.1,
+    "c": 1.1
+  },
+  "velocity_147": {
+    "covariate": "pipe_147_roughness",
+    "a": 0.1,
+    "c": 1.1400000000000001
+  },
+  "velocity_149": {
+    "covariate": "pipe_149_roughness",
+    "a": 0.1,
+    "c": 1.18
+  },
+  "velocity_151": {
+    "covariate": "pipe_151_roughness",
+    "a": 0.1,
+    "c": 1.02
+  },
+  "velocity_153": {
+    "covariate": "pipe_153_roughness",
+    "a": 0.1,
+    "c": 1.06
+  },
+  "velocity_155": {
+    "covariate": "pipe_155_roughness",
+    "a": 0.1,
+    "c": 1.1
+  },
+  "velocity_159": {
+    "covariate": "pipe_159_roughness",
+    "a": 0.1,
+    "c": 1.18
+  },
+  "velocity_161": {
+    "covariate": "pipe_161_roughness",
+    "a": 0.1,
+    "c": 1.02
+  },
+  "velocity_163": {
+    "covariate": "pipe_163_roughness",
+    "a": 0.1,
+    "c": 1.06
+  },
+  "velocity_169": {
+    "covariate": "pipe_169_roughness",
+    "a": 0.1,
+    "c": 1.18
+  },
+  "velocity_171": {
+    "covariate": "pipe_171_roughness",
+    "a": 0.1,
+    "c": 1.02
+  },
+  "velocity_173": {
+    "covariate": "pipe_173_roughness",
+    "a": 0.1,
+    "c": 1.06
+  },
+  "velocity_175": {
+    "covariate": "pipe_175_roughness",
+    "a": 0.1,
+    "c": 1.1
+  },
+  "velocity_177": {
+    "covariate": "pipe_177_roughness",
+    "a": 0.1,
+    "c": 1.1400000000000001
+  },
+  "velocity_179": {
+    "covariate": "pipe_179_roughness",
+    "a": 0.1,
+    "c": 1.18
+  },
+  "velocity_180": {
+    "covariate": "pipe_180_roughness",
+    "a": 0.1,
+    "c": 1.0
+  },
+  "velocity_181": {
+    "covariate": "pipe_181_roughness",
+    "a": 0.1,
+    "c": 1.02
+  },
+  "velocity_183": {
+    "covariate": "pipe_183_roughness",
+    "a": 0.1,
+    "c": 1.06
+  },
+  "velocity_185": {
+    "covariate": "pipe_185_roughness",
+    "a": 0.1,
+    "c": 1.1
+  },
+  "velocity_186": {
+    "covariate": "pipe_186_roughness",
+    "a": 0.1,
+    "c": 1.12
+  },
+  "velocity_187": {
+    "covariate": "pipe_187_roughness",
+    "a": 0.1,
+    "c": 1.1400000000000001
+  },
+  "velocity_189": {
+    "covariate": "pipe_189_roughness",
+    "a": 0.1,
+    "c": 1.18
+  },
+  "velocity_191": {
+    "covariate": "pipe_191_roughness",
+    "a": 0.1,
+    "c": 1.02
+  },
+  "velocity_193": {
+    "covariate": "pipe_193_roughness",
+    "a": 0.1,
+    "c": 1.06
+  },
+  "velocity_195": {
+    "covariate": "pipe_195_roughness",
+    "a": 0.1,
+    "c": 1.1
+  },
+  "velocity_197": {
+    "covariate": "pipe_197_roughness",
+    "a": 0.1,
+    "c": 1.1400000000000001
+  },
+  "velocity_199": {
+    "covariate": "pipe_199_roughness",
+    "a": 0.1,
+    "c": 1.18
+  },
+  "velocity_201": {
+    "covariate": "pipe_201_roughness",
+    "a": 0.1,
+    "c": 1.02
+  },
+  "velocity_202": {
+    "covariate": "pipe_202_roughness",
+    "a": 0.1,
+    "c": 1.04
+  },
+  "velocity_203": {
+    "covariate": "pipe_203_roughness",
+    "a": 0.1,
+    "c": 1.06
+  },
+  "velocity_204": {
+    "covariate": "pipe_204_roughness",
+    "a": 0.1,
+    "c": 1.08
+  },
+  "velocity_205": {
+    "covariate": "pipe_205_roughness",
+    "a": 0.1,
+    "c": 1.1
+  },
+  "velocity_207": {
+    "covariate": "pipe_207_roughness",
+    "a": 0.1,
+    "c": 1.1400000000000001
+  },
+  "velocity_209": {
+    "covariate": "pipe_209_roughness",
+    "a": 0.1,
+    "c": 1.18
+  },
+  "velocity_211": {
+    "covariate": "pipe_211_roughness",
+    "a": 0.1,
+    "c": 1.02
+  },
+  "velocity_213": {
+    "covariate": "pipe_213_roughness",
+    "a": 0.1,
+    "c": 1.06
+  },
+  "velocity_215": {
+    "covariate": "pipe_215_roughness",
+    "a": 0.1,
+    "c": 1.1
+  },
+  "velocity_217": {
+    "covariate": "pipe_217_roughness",
+    "a": 0.1,
+    "c": 1.1400000000000001
+  },
+  "velocity_219": {
+    "covariate": "pipe_219_roughness",
+    "a": 0.1,
+    "c": 1.18
+  },
+  "velocity_221": {
+    "covariate": "pipe_221_roughness",
+    "a": 0.1,
+    "c": 1.02
+  },
+  "velocity_223": {
+    "covariate": "pipe_223_roughness",
+    "a": 0.1,
+    "c": 1.06
+  },
+  "velocity_225": {
+    "covariate": "pipe_225_roughness",
+    "a": 0.1,
+    "c": 1.1
+  },
+  "velocity_229": {
+    "covariate": "pipe_229_roughness",
+    "a": 0.1,
+    "c": 1.18
+  },
+  "velocity_231": {
+    "covariate": "pipe_231_roughness",
+    "a": 0.1,
+    "c": 1.02
+  },
+  "velocity_233": {
+    "covariate": "pipe_233_roughness",
+    "a": 0.1,
+    "c": 1.06
+  },
+  "velocity_235": {
+    "covariate": "pipe_235_roughness",
+    "a": 0.1,
+    "c": 1.1
+  },
+  "velocity_237": {
+    "covariate": "pipe_237_roughness",
+    "a": 0.1,
+    "c": 1.1400000000000001
+  },
+  "velocity_238": {
+    "covariate": "pipe_238_roughness",
+    "a": 0.1,
+    "c": 1.16
+  },
+  "velocity_239": {
+    "covariate": "pipe_239_roughness",
+    "a": 0.1,
+    "c": 1.18
+  },
+  "velocity_240": {
+    "covariate": "pipe_240_roughness",
+    "a": 0.1,
+    "c": 1.0
+  },
+  "velocity_241": {
+    "covariate": "pipe_241_roughness",
+    "a": 0.1,
+    "c": 1.02
+  },
+  "velocity_243": {
+    "covariate": "pipe_243_roughness",
+    "a": 0.1,
+    "c": 1.06
+  },
+  "velocity_245": {
+    "covariate": "pipe_245_roughness",
+    "a": 0.1,
+    "c": 1.1
+  },
+  "velocity_247": {
+    "covariate": "pipe_247_roughness",
+    "a": 0.1,
+    "c": 1.1400000000000001
+  },
+  "velocity_249": {
+    "covariate": "pipe_249_roughness",
+    "a": 0.1,
+    "c": 1.18
+  },
+  "velocity_251": {
+    "covariate": "pipe_251_roughness",
+    "a": 0.1,
+    "c": 1.02
+  },
+  "velocity_257": {
+    "covariate": "pipe_257_roughness",
+    "a": 0.1,
+    "c": 1.1400000000000001
+  },
+  "velocity_261": {
+    "covariate": "pipe_261_roughness",
+    "a": 0.1,
+    "c": 1.02
+  },
+  "velocity_263": {
+    "covariate": "pipe_263_roughness",
+    "a": 0.1,
+    "c": 1.06
+  },
+  "velocity_269": {
+    "covariate": "pipe_269_roughness",
+    "a": 0.1,
+    "c": 1.18
+  },
+  "velocity_271": {
+    "covariate": "pipe_271_roughness",
+    "a": 0.1,
+    "c": 1.02
+  },
+  "velocity_273": {
+    "covariate": "pipe_273_roughness",
+    "a": 0.1,
+    "c": 1.06
+  },
+  "velocity_275": {
+    "covariate": "pipe_275_roughness",
+    "a": 0.1,
+    "c": 1.1
+  },
+  "velocity_277": {
+    "covariate": "pipe_277_roughness",
+    "a": 0.1,
+    "c": 1.1400000000000001
+  },
+  "velocity_281": {
+    "covariate": "pipe_281_roughness",
+    "a": 0.1,
+    "c": 1.02
+  },
+  "velocity_283": {
+    "covariate": "pipe_283_roughness",
+    "a": 0.1,
+    "c": 1.06
+  },
+  "velocity_285": {
+    "covariate": "pipe_285_roughness",
+    "a": 0.1,
+    "c": 1.1
+  },
+  "velocity_287": {
+    "covariate": "pipe_287_roughness",
+    "a": 0.1,
+    "c": 1.1400000000000001
+  },
+  "velocity_289": {
+    "covariate": "pipe_289_roughness",
+    "a": 0.1,
+    "c": 1.18
+  },
+  "velocity_291": {
+    "covariate": "pipe_291_roughness",
+    "a": 0.1,
+    "c": 1.02
+  },
+  "velocity_293": {
+    "covariate": "pipe_293_roughness",
+    "a": 0.1,
+    "c": 1.06
+  },
+  "velocity_295": {
+    "covariate": "pipe_295_roughness",
+    "a": 0.1,
+    "c": 1.1
+  },
+  "velocity_297": {
+    "covariate": "pipe_297_roughness",
+    "a": 0.1,
+    "c": 1.1400000000000001
+  },
+  "velocity_299": {
+    "covariate": "pipe_299_roughness",
+    "a": 0.1,
+    "c": 1.18
+  },
+  "velocity_301": {
+    "covariate": "pipe_301_roughness",
+    "a": 0.1,
+    "c": 1.02
+  },
+  "velocity_303": {
+    "covariate": "pipe_303_roughness",
+    "a": 0.1,
+    "c": 1.06
+  },
+  "velocity_305": {
+    "covariate": "pipe_305_roughness",
+    "a": 0.1,
+    "c": 1.1
+  },
+  "velocity_307": {
+    "covariate": "pipe_307_roughness",
+    "a": 0.1,
+    "c": 1.1400000000000001
+  },
+  "velocity_309": {
+    "covariate": "pipe_309_roughness",
+    "a": 0.1,
+    "c": 1.18
+  },
+  "velocity_311": {
+    "covariate": "pipe_311_roughness",
+    "a": 0.1,
+    "c": 1.02
+  },
+  "velocity_313": {
+    "covariate": "pipe_313_roughness",
+    "a": 0.1,
+    "c": 1.06
+  },
+  "velocity_315": {
+    "covariate": "pipe_315_roughness",
+    "a": 0.1,
+    "c": 1.1
+  },
+  "velocity_317": {
+    "covariate": "pipe_317_roughness",
+    "a": 0.1,
+    "c": 1.1400000000000001
+  },
+  "velocity_319": {
+    "covariate": "pipe_319_roughness",
+    "a": 0.1,
+    "c": 1.18
+  },
+  "velocity_321": {
+    "covariate": "pipe_321_roughness",
+    "a": 0.1,
+    "c": 1.02
+  },
+  "velocity_323": {
+    "covariate": "pipe_323_roughness",
+    "a": 0.1,
+    "c": 1.06
+  },
+  "velocity_325": {
+    "covariate": "pipe_325_roughness",
+    "a": 0.1,
+    "c": 1.1
+  },
+  "velocity_329": {
+    "covariate": "pipe_329_roughness",
+    "a": 0.1,
+    "c": 1.18
+  },
+  "velocity_330": {
+    "covariate": "pipe_330_roughness",
+    "a": 0.1,
+    "c": 1.0
+  },
+  "velocity_333": {
+    "covariate": "pipe_333_roughness",
+    "a": 0.1,
+    "c": 1.06
+  }
+}

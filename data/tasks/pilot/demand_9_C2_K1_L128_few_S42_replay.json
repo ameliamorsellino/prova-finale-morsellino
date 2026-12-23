@@ -1,0 +1,61 @@
+{
+    "configuration": "C2",
+    "nominal_context_length": 2048,
+    "context_length": 2048,
+    "prediction_length": 256,
+    "event_length": 128,
+    "regime": "few",
+    "n_events": 2,
+    "observational_prefix": 1688,
+    "gap_length": 32,
+    "end_buffer": 40,
+    "history_events": [
+        {
+            "start": 1688,
+            "end": 1816,
+            "peak_factors": [
+                8.0
+            ]
+        },
+        {
+            "start": 1848,
+            "end": 1976,
+            "peak_factors": [
+                8.0
+            ]
+        }
+    ],
+    "future_start": 64,
+    "future_end": 192,
+    "future_event_length": 128,
+    "task_id": "demand_9_C2_K1_L128_few_S42_replay",
+    "pair_id": "demand_9_C2_K1_L128_few_S42",
+    "network": "Net1",
+    "target_name": "demand_9",
+    "scenario": "replay",
+    "n_covariates": 1,
+    "covariate_names": [
+        "reservoir_9_base_head"
+    ],
+    "covariate_encodings": [
+        {
+            "name": "reservoir_9_base_head",
+            "original_base_value": 243.84,
+            "encoding": "physical",
+            "input_unit": "m"
+        }
+    ],
+    "primary_covariate": "reservoir_9_base_head",
+    "secondary_covariates": [],
+    "baseline_start": 0,
+    "root_seed": 42,
+    "actual_seed": 17373452726145646945,
+    "future_event": {
+        "start": 64,
+        "end": 192,
+        "peak_factors": [
+            8.0
+        ]
+    },
+    "replay_reference_event": 1
+}

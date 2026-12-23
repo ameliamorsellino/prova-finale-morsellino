@@ -1,0 +1,12 @@
+{
+  "expected_pairs": 7400,
+  "processed_pairs": 7400,
+  "accepted_pairs": 7246,
+  "rejected_pairs": 154,
+  "accepted_tasks": 14492,
+  "rejected_tasks": 308,
+  "acceptance_rate": 0.9791891891891892,
+  "new_pairs": 7380,
+  "skipped_pairs": 20,
+  "complete": true
+}

@@ -1,0 +1,15 @@
+task_id,context_length,prediction_length,n_covariates,mode,runtime_context,runtime_future,inference_seconds,full_history_found,full_covariate_history_found,full_future_covariates_found,quantile_crossings
+pressure_22_C1_K1_L64_few_S42_replay,1024,128,1,native,2048,320,0.205825,True,True,True,0
+pressure_22_C1_K1_L64_few_S42_novel,1024,128,1,native,2048,320,0.198707,True,True,True,0
+pressure_22_C1_K3_L64_few_S42_replay,1024,128,3,native,2048,320,0.37067,True,True,True,0
+pressure_22_C1_K3_L64_few_S42_novel,1024,128,3,native,2048,320,0.326215,True,True,True,0
+demand_9_C2_K1_L128_few_S42_replay,2048,256,1,native,2048,320,0.20001,True,True,True,0
+demand_9_C2_K1_L128_few_S42_novel,2048,256,1,native,2048,320,0.205526,True,True,True,0
+pressure_10_C1_K1_L64_few_S42_replay,1024,128,1,native,2048,320,0.20319,True,True,True,0
+pressure_10_C1_K1_L64_few_S42_novel,1024,128,1,native,2048,320,0.210471,True,True,True,0
+velocity_112_C1_K3_L512_few_S42_replay,1876,128,3,native,2048,320,0.305071,True,True,True,0
+velocity_112_C1_K3_L512_few_S42_novel,1876,128,3,native,2048,320,0.301124,True,True,True,0
+pressure_22_C3_K5_L64_few_S42_replay,4096,384,5,extended,4096,384,0.712381,True,True,True,0
+pressure_22_C3_K5_L64_few_S42_novel,4096,384,5,extended,4096,384,0.68676,True,True,True,0
+flowrate_112_C4_K5_L64_many_S42_replay,8192,512,5,extended,8192,512,1.343536,True,True,True,0
+flowrate_112_C4_K5_L64_many_S42_novel,8192,512,5,extended,8192,512,1.345529,True,True,True,0

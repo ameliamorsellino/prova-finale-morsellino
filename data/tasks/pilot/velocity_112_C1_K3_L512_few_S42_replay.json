@@ -1,0 +1,84 @@
+{
+    "configuration": "C1",
+    "nominal_context_length": 1024,
+    "context_length": 1876,
+    "prediction_length": 128,
+    "event_length": 512,
+    "regime": "few",
+    "n_events": 2,
+    "observational_prefix": 751,
+    "gap_length": 32,
+    "end_buffer": 37,
+    "history_events": [
+        {
+            "start": 751,
+            "end": 1263,
+            "peak_factors": [
+                8.0,
+                6.0,
+                4.0
+            ]
+        },
+        {
+            "start": 1295,
+            "end": 1807,
+            "peak_factors": [
+                8.0,
+                6.0,
+                2.0
+            ]
+        }
+    ],
+    "future_start": 0,
+    "future_end": 128,
+    "future_event_length": 128,
+    "task_id": "velocity_112_C1_K3_L512_few_S42_replay",
+    "pair_id": "velocity_112_C1_K3_L512_few_S42",
+    "network": "Net1",
+    "target_name": "velocity_112",
+    "scenario": "replay",
+    "n_covariates": 3,
+    "covariate_names": [
+        "pipe_112_roughness",
+        "junction_11_base_demand",
+        "junction_12_base_demand"
+    ],
+    "covariate_encodings": [
+        {
+            "name": "pipe_112_roughness",
+            "original_base_value": 100.0,
+            "encoding": "physical",
+            "input_unit": "dimensionless"
+        },
+        {
+            "name": "junction_11_base_demand",
+            "original_base_value": 0.00946352946,
+            "encoding": "physical",
+            "input_unit": "m3/s"
+        },
+        {
+            "name": "junction_12_base_demand",
+            "original_base_value": 0.00946352946,
+            "encoding": "physical",
+            "input_unit": "m3/s"
+        }
+    ],
+    "primary_covariate": "pipe_112_roughness",
+    "secondary_covariates": [
+        "junction_11_base_demand",
+        "junction_12_base_demand"
+    ],
+    "baseline_start": 0,
+    "root_seed": 42,
+    "actual_seed": 6434034114639631835,
+    "future_event": {
+        "start": 0,
+        "end": 128,
+        "peak_factors": [
+            8.0,
+            6.0,
+            2.0
+        ]
+    },
+    "replay_reference_event": 1
+}

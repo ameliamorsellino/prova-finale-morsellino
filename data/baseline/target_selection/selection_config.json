@@ -1,0 +1,142 @@
+{
+  "seed": 42,
+  "networks": [
+    "Net1",
+    "Net3",
+    "Net6"
+  ],
+  "quota_per_network": [
+    {
+      "variable": "pressure",
+      "entity_type": "junction",
+      "count": 3
+    },
+    {
+      "variable": "pressure",
+      "entity_type": "tank",
+      "count": 1
+    },
+    {
+      "variable": "demand",
+      "entity_type": "reservoir",
+      "count": 1
+    },
+    {
+      "variable": "demand",
+      "entity_type": "tank",
+      "count": 1
+    },
+    {
+      "variable": "flowrate",
+      "entity_type": "pipe",
+      "count": 2
+    },
+    {
+      "variable": "flowrate",
+      "entity_type": "pump",
+      "count": 1
+    },
+    {
+      "variable": "velocity",
+      "entity_type": "pipe",
+      "count": 3
+    }
+  ],
+  "method": "rank strata on node/endpoint-mean betweenness; uniform seeded draw per stratum",
+  "pilot_method": "fixed subset of reduced targets",
+  "other_recorded_features": [
+    "degree",
+    "closeness",
+    "source_distance_hops",
+    "baseline variability"
+  ],
+  "eligibility_scope": "offline annual baseline screening, not based on model errors",
+  "exclusion_policy": [
+    "unsupported family",
+    "nonfinite topology or baseline",
+    "all zero or constant annual target",
+    "negative pressure",
+    "pump directly named in a recorded annual EPANET pump warning"
+  ],
+  "node_topology_sha256": "9027870f33d4cb5c40df892c4b057ba59b6baf268b6e866b54aed70fa204a8e3",
+  "link_topology_sha256": "d63cd567b1033e38c931de1d5494a9a02e6531379a767d928083168a9b11792b",
+  "numpy_version": "2.5.5",
+  "pandas_version": "3.1.2",
+  "baseline_audits": [
+    {
+      "network": "Net1",
+      "baseline_file": "data/baseline/net1_baseline.npz",
+      "baseline_sha256": "c973ac5b7f89eece75beb25625a8e405be2eae5794a35eeb9d3250545448ad54",
+      "baseline_shape": [
+        8761,
+        37
+      ],
+      "warning_audit": {
+        "report_available": false,
+        "report_warning_lines": null,
+        "pump_warning_lines": null,
+        "warned_pump_count": null
+      }
+    },
+    {
+      "network": "Net3",
+      "baseline_file": "data/baseline/net3_baseline.npz",
+      "baseline_sha256": "cbdd7b464a7c80dcb8cbc46ec11872b808ea5e377d4b69229d09a3ac792043f7",
+      "baseline_shape": [
+        8761,
+        336
+      ],
+      "warning_audit": {
+        "report_available": true,
+        "report_warning_lines": 0,
+        "pump_warning_lines": 0,
+        "warned_pump_count": 0,
+        "report_file": "results/network_analysis/epanet_runs/net3_baseline.rpt",
+        "report_sha256": "bf4a2a43cc0fcf338f9bccc9e2005259d97ac0c54c4e09e7d1da479865e7d235"
+      }
+    },
+    {
+      "network": "Net6",
+      "baseline_file": "data/baseline/net6_baseline.npz",
+      "baseline_sha256": "79f07b83a63d508ea14746a96e93b96fc1ef7d01f441be6b4b697db6a216e89a",
+      "baseline_shape": [
+        8761,
+        11107
+      ],
+      "warning_audit": {
+        "report_available": true,
+        "report_warning_lines": 440,
+        "pump_warning_lines": 439,
+        "warned_pump_count": 1,
+        "report_file": "results/network_analysis/epanet_runs/net6_baseline.rpt",
+        "report_sha256": "45093b58b870308de2381556b3b3105f71cf5db7a5cfd33ab2bf3224dacf85b5"
+      }
+    }
+  ],
+  "manifests": {
+    "pilot": {
+      "count_by_network": {
+        "Net1": 4,
+        "Net3": 4,
+        "Net6": 4
+      },
+      "sha256": "8ce334c270f9ff8a4bb0bebb0e1b7f9834523608d37cfe803857f3855443aeb2"
+    },
+    "reduced": {
+      "count_by_network": {
+        "Net1": 12,
+        "Net3": 12,
+        "Net6": 12
+      },
+      "sha256": "e7a209aa52ab8a4d6b8b4f067037da50fb46a2fbb6cf8a391a0dc16fecaeaba0"
+    },
+    "full": {
+      "count_by_network": {
+        "Net1": 37,
+        "Net3": 335,
+        "Net6": 11076
+      },
+      "sha256": "a7d65d50dd6f4a2e5b8968879012c64d9981a0d58703338af36d6a0682f6ff82"
+    }
+  }
+}

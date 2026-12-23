@@ -1,0 +1,28 @@
+{
+  "network": "Net1",
+  "models": [
+    "t0",
+    "naive"
+  ],
+  "scope": "full_t0",
+  "dataset_tasks": 14492,
+  "selected_tasks": 14492,
+  "evaluated_tasks": 14492,
+  "excluded_tasks": 0,
+  "task_model_rows": 28984,
+  "manifest_sha256": "74c5da866f04d857cdf7743187177df5eb1e8aecced4e91620f35ae7ccd84c22",
+  "metrics_sha256": "4ced59d2d90906fb350b6491be67e049840b3c53a689f3eb2e2905656baf0db1",
+  "model_run_config_sha256": "fb3327fef19238f1735b8da81aa65ae01e0a4e40d4149679d170aac77065e35b",
+  "output_sha256": {
+    "task_metrics.csv": "ae69c5e3c8a9d2dd2df7f4953be5a6bf50da40e32a85a4fdbc1ba826abc7f567",
+    "excluded_tasks.csv": "34c0a915685d754a6bff22579a3ea37a5d4f4658e4541f0bc6b37752eba39071",
+    "overall_metrics.csv": "161a311c47b3868b228d9f765fad0ef78e903723c02a81086e555e6da020ab89",
+    "scenario_metrics.csv": "2c719c48abc26d7ca8002164c9a8821bde13f2bf3c5dc30604feb07ec7ffda0e",
+    "covariate_metrics.csv": "79953a827a0e9af6bfe5569754fd1780314c50ec737f71d28f1a8c4b9cf5b96b",
+    "configuration_metrics.csv": "3279ce69ab891476e67aa02df90998f988153d0af209b9242fda0acd7274e357",
+    "event_length_metrics.csv": "fdaa97ab625c16a68d434d50bc9ef7c4f93981c278b8b22c015dbbfb96ab8790",
+    "history_events_metrics.csv": "9f238281be1746546ccb3bb8f07c046408137b22b5a85409b4a3fe63bb58951e",
+    "regime_metrics.csv": "e5af5f1dee384dd36f41593bfca4a40de2f20e1ae80ea5b88dd0170c63fd6406",
+    "target_metrics.csv": "9a982835180f4087d01f2eb8d1798b97e0b678bd8a276597d136f9844d2c4514"
+  }
+}

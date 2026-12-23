@@ -1,0 +1,40 @@
+{
+  "mode": "reduced",
+  "scope": "complete",
+  "networks": [
+    "Net1",
+    "Net3",
+    "Net6"
+  ],
+  "comparison_summary_sha256": "7a6b09fcc0945c55edf5ccdb48d0eabaaa87548d3981bc4a7e8ae1b5f966aa60",
+  "topology_input_sha256": {
+    "topology_metrics.csv": "3c226c1388430a693f0b4264c63bd88862c3133bdd2b08986884d515a023b6de",
+    "node_topology_metrics.csv": "9027870f33d4cb5c40df892c4b057ba59b6baf268b6e866b54aed70fa204a8e3",
+    "link_topology_metrics.csv": "d63cd567b1033e38c931de1d5494a9a02e6531379a767d928083168a9b11792b",
+    "targets_reduced.csv": "e7a209aa52ab8a4d6b8b4f067037da50fb46a2fbb6cf8a391a0dc16fecaeaba0"
+  },
+  "target_supports": [
+    "matched",
+    "raw_pairs_deduplicated"
+  ],
+  "correlations_computed": true,
+  "method": "original skill aggregated by target and scenario; complete paired nonduplicated task support; physical entity means for within-network correlations",
+  "limitations": [
+    "Only three network topologies; no network-level regression or significance testing.",
+    "Within-network correlations use physical entities, not individual forecasting tasks.",
+    "Pooled same-variable/component rank correlations are exploratory, not causal.",
+    "At least four valid observations and nonconstant ranks are required for correlations.",
+    "Structural graph metrics ignore hydraulic operating states; link features are endpoint summaries.",
+    "Target type, baseline dynamics, intervention factors and selection may confound associations.",
+    "Smoke evaluations provide coverage and join validation only."
+  ],
+  "output_sha256": {
+    "network_performance_topology.csv": "27b88d709d77673ba40d438fc0999dc9e62726fab132e4be39cd96214ec00de1",
+    "target_performance_topology.csv": "01dbdd5302accf7037e76aae8b7d937fb9d5df0440d5a2141acc694a3aab50bc",
+    "target_scenario_gap.csv": "41ea1e3d0de4324f0a2350030e43c149eebfc75393afd704a49b4d4899b8b7fb",
+    "entity_performance_topology.csv": "3b720569914566150fbfb180dea57a44819d4dc681219d70db2182c4ba5088aa",
+    "entity_scenario_gap.csv": "289852bfae70ebbd38cfa011f9c2426c2532f2eb6e74fad1841e25876347d8e8",
+    "exploratory_spearman.csv": "926bf0289faf9e4144c70702f772e00ea53931b681b0aadb057345633b3aabe8",
+    "target_topology_scatter.png": "f552a51af6a0db5b8ee14a608a6f77f273f52d1e680947a4a38496b0fbd44c2b"
+  }
+}

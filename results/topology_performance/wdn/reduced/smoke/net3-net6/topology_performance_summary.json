@@ -1,0 +1,36 @@
+{
+  "mode": "reduced",
+  "scope": "smoke",
+  "networks": [
+    "Net3",
+    "Net6"
+  ],
+  "comparison_summary_sha256": "266ede19afbadf57db768400e9d99c1230b6b72bded5349d908fe7bacc8036aa",
+  "topology_input_sha256": {
+    "topology_metrics.csv": "3c226c1388430a693f0b4264c63bd88862c3133bdd2b08986884d515a023b6de",
+    "node_topology_metrics.csv": "9027870f33d4cb5c40df892c4b057ba59b6baf268b6e866b54aed70fa204a8e3",
+    "link_topology_metrics.csv": "d63cd567b1033e38c931de1d5494a9a02e6531379a767d928083168a9b11792b",
+    "targets_reduced.csv": "e7a209aa52ab8a4d6b8b4f067037da50fb46a2fbb6cf8a391a0dc16fecaeaba0"
+  },
+  "target_supports": [
+    "raw_pairs_deduplicated"
+  ],
+  "correlations_computed": false,
+  "method": "original skill aggregated by target and scenario; complete paired nonduplicated task support; physical entity means for within-network correlations",
+  "limitations": [
+    "Only three network topologies; no network-level regression or significance testing.",
+    "Within-network correlations use physical entities, not individual forecasting tasks.",
+    "Pooled same-variable/component rank correlations are exploratory, not causal.",
+    "At least four valid observations and nonconstant ranks are required for correlations.",
+    "Structural graph metrics ignore hydraulic operating states; link features are endpoint summaries.",
+    "Target type, baseline dynamics, intervention factors and selection may confound associations.",
+    "Smoke evaluations provide coverage and join validation only."
+  ],
+  "output_sha256": {
+    "network_performance_topology.csv": "51da8d9b6c59136c1e00d97666e18b3fb0026e8a553781da05a0e06784182946",
+    "target_performance_topology.csv": "62172295404c39b8b304ac4f4221a10afbbda33fe55add986bebb8a2cc9ef4c0",
+    "target_scenario_gap.csv": "d1f4033503e870a901b44668495f328b9c5ac89ebec3a9febddf079a4c5ec340",
+    "entity_performance_topology.csv": "524f3dfe8c6c87d288e25d8e2d164f4146ed6f51b784df6144ca514cf397d1a0",
+    "entity_scenario_gap.csv": "b743d004294e98774d9eb0bb0396b560ba99c564de950bb04f63e6d6316a69ae"
+  }
+}

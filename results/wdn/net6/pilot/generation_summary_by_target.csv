@@ -1,0 +1,5 @@
+target_name,total_pairs,accepted_pairs,rejected_pairs,accepted_tasks,acceptance_rate
+pressure_JUNCTION-196,8,8,0,16,1.0
+demand_TANK-3342,8,6,2,12,0.75
+flowrate_LINK-1960,8,8,0,16,1.0
+velocity_LINK-3193,8,8,0,16,1.0

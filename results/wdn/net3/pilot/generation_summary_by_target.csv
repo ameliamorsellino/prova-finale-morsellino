@@ -1,0 +1,5 @@
+target_name,total_pairs,accepted_pairs,rejected_pairs,accepted_tasks,acceptance_rate
+pressure_195,8,8,0,16,1.0
+demand_3,8,6,2,12,0.75
+flowrate_299,8,8,0,16,1.0
+velocity_133,8,8,0,16,1.0

@@ -1,0 +1,51 @@
+{
+  "network": "Net6",
+  "mode": "baseline",
+  "engine": "EPANET 2.2",
+  "wntr_version": "1.5.0",
+  "numpy_version": "2.5.5",
+  "inp_sha256": "9a2ac6412469d4a5dc6352fc249f0c9841047ad1b908e0b7051faf1b55dcafab",
+  "original_timing": {
+    "duration_s": 345600,
+    "hydraulic_timestep_s": 3600,
+    "report_timestep_s": 3600,
+    "pattern_timestep_s": 3600,
+    "report_start_s": 0,
+    "pattern_start_s": 0
+  },
+  "run_timing": {
+    "duration_s": 31536000,
+    "hydraulic_timestep_s": 3600,
+    "report_timestep_s": 3600,
+    "pattern_timestep_s": 3600,
+    "report_start_s": 0,
+    "pattern_start_s": 0
+  },
+  "headloss_model": "H-W",
+  "demand_model": "DDA",
+  "original_controls_retained": 124,
+  "observations": 8761,
+  "candidate_targets": 11107,
+  "candidate_counts": {
+    "pressure": 3355,
+    "demand": 33,
+    "flowrate": 3890,
+    "velocity": 3829
+  },
+  "candidate_policy": "Net1 families: junction/tank pressure, reservoir/tank demand, pipe/pump flow, pipe velocity; valve targets deferred",
+  "constant_targets": 30,
+  "all_zero_targets": 26,
+  "targets_with_negative_pressure": 0,
+  "report_warning_lines": 440,
+  "report_warning_examples": [
+    "WARNING: Pump PUMP-3867 open but exceeds maximum flow at 51:44:31 hrs.",
+    "WARNING: Pump PUMP-3867 open but exceeds maximum flow at 76:23:29 hrs.",
+    "WARNING: Pump PUMP-3867 open but exceeds maximum flow at 88:52:26 hrs.",
+    "WARNING: Pump PUMP-3867 open but exceeds maximum flow at 100:28:00 hrs.",
+    "WARNING: Pump PUMP-3867 open but exceeds maximum flow at 124:30:18 hrs."
+  ],
+  "simulation_seconds": 252.34459128299932,
+  "peak_process_ram_gib": 4.943157196044922,
+  "epanet_report": "results/network_analysis/epanet_runs/net6_baseline.rpt",
+  "data_file": "data/baseline/net6_baseline.npz"
+}

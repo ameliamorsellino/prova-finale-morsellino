@@ -1,0 +1,61 @@
+{
+    "configuration": "C1",
+    "nominal_context_length": 1024,
+    "context_length": 1024,
+    "prediction_length": 128,
+    "event_length": 64,
+    "regime": "few",
+    "n_events": 2,
+    "observational_prefix": 812,
+    "gap_length": 32,
+    "end_buffer": 20,
+    "history_events": [
+        {
+            "start": 812,
+            "end": 876,
+            "peak_factors": [
+                6.0
+            ]
+        },
+        {
+            "start": 908,
+            "end": 972,
+            "peak_factors": [
+                2.0
+            ]
+        }
+    ],
+    "future_start": 32,
+    "future_end": 96,
+    "future_event_length": 64,
+    "task_id": "pressure_10_C1_K1_L64_few_S42_novel",
+    "pair_id": "pressure_10_C1_K1_L64_few_S42",
+    "network": "Net1",
+    "target_name": "pressure_10",
+    "scenario": "novel",
+    "n_covariates": 1,
+    "covariate_names": [
+        "junction_10_base_demand"
+    ],
+    "covariate_encodings": [
+        {
+            "name": "junction_10_base_demand",
+            "original_base_value": 0.0,
+            "encoding": "factor",
+            "input_unit": "dimensionless"
+        }
+    ],
+    "primary_covariate": "junction_10_base_demand",
+    "secondary_covariates": [],
+    "baseline_start": 0,
+    "root_seed": 42,
+    "actual_seed": 9717548705609721743,
+    "future_event": {
+        "start": 32,
+        "end": 96,
+        "peak_factors": [
+            13.768985165477908
+        ]
+    },
+    "replay_reference_event": null
+}

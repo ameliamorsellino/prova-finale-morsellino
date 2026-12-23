@@ -1,0 +1,4 @@
+network,evaluated_tasks,pairs_with_evaluated_task,incomplete_pairs,duplicate_many_pairs,eligible_pairs_after_deduplication,common_pairs,common_tasks,fraction_of_evaluated_tasks_matched
+Net1,1042,521,0,33,488,450,900,0.8637236084452975
+Net3,978,489,0,31,458,450,900,0.9202453987730062
+Net6,1060,530,0,34,496,450,900,0.8490566037735849

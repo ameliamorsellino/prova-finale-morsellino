@@ -1,0 +1,13 @@
+support,network,entity_kind,entity_id,model,topology_degree,topology_betweenness,topology_closeness,topology_source_distance_hops,replay_minus_novel_wql_pp,replay_minus_novel_wape_pp
+raw_pairs_deduplicated,Net3,node,3,chronos2,1.0,0.0,0.08135593220338982,0.0,-1.664719622339348,-1.8406993080054121
+raw_pairs_deduplicated,Net3,node,3,naive,1.0,0.0,0.08135593220338982,0.0,0.0,0.0
+raw_pairs_deduplicated,Net3,node,3,t0,1.0,0.0,0.08135593220338982,0.0,16.124813735331543,19.60517332137408
+raw_pairs_deduplicated,Net3,node,3,tirex2,1.0,0.0,0.08135593220338982,0.0,13.862556276869853,15.654572042417115
+raw_pairs_deduplicated,Net6,node,RESERVOIR-3323,chronos2,1.0,0.0,0.02103290034605547,0.0,13.152848611798937,16.639332434228805
+raw_pairs_deduplicated,Net6,node,RESERVOIR-3323,naive,1.0,0.0,0.02103290034605547,0.0,0.0,0.0
+raw_pairs_deduplicated,Net6,node,RESERVOIR-3323,t0,1.0,0.0,0.02103290034605547,0.0,9.174730619700625,15.741646902308844
+raw_pairs_deduplicated,Net6,node,RESERVOIR-3323,tirex2,1.0,0.0,0.02103290034605547,0.0,11.11301372654534,17.79176102259015
+raw_pairs_deduplicated,Net6,node,TANK-3342,chronos2,1.0,0.0,0.015827487463025952,0.0,0.41020021397934414,0.8581512406036893
+raw_pairs_deduplicated,Net6,node,TANK-3342,naive,1.0,0.0,0.015827487463025952,0.0,0.0,0.0
+raw_pairs_deduplicated,Net6,node,TANK-3342,t0,1.0,0.0,0.015827487463025952,0.0,2.66269326601234,4.52260434552791
+raw_pairs_deduplicated,Net6,node,TANK-3342,tirex2,1.0,0.0,0.015827487463025952,0.0,0.35065591674344176,0.5563337963127921

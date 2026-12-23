@@ -2,3 +2,12 @@
 checkpoints/
 __pycache__/
 *.pyc
+data/tasks/full/
+results/predictions/full/
+data/tasks/wdn/
+results/predictions/wdn/
+# Large generated datasets
+data/baseline/net6_baseline.npz
+
+# EPANET binary simulation outputs
+*.bin

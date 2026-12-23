@@ -1,0 +1,187 @@
+{
+    "pressure_10": {
+        "covariate": "junction_10_base_demand",
+        "a": 0.09,
+        "c": 1.0
+    },
+    "pressure_11": {
+        "covariate": "junction_11_base_demand",
+        "a": 0.09,
+        "c": 1.05
+    },
+    "pressure_12": {
+        "covariate": "junction_12_base_demand",
+        "a": 0.09,
+        "c": 1.1
+    },
+    "pressure_13": {
+        "covariate": "junction_13_base_demand",
+        "a": 0.09,
+        "c": 1.15
+    },
+    "pressure_21": {
+        "covariate": "junction_21_base_demand",
+        "a": 0.09,
+        "c": 1.05
+    },
+    "pressure_22": {
+        "covariate": "junction_22_base_demand",
+        "a": 0.09,
+        "c": 1.1
+    },
+    "pressure_23": {
+        "covariate": "junction_23_base_demand",
+        "a": 0.09,
+        "c": 1.15
+    },
+    "pressure_31": {
+        "covariate": "junction_31_base_demand",
+        "a": 0.09,
+        "c": 1.05
+    },
+    "pressure_32": {
+        "covariate": "junction_32_base_demand",
+        "a": 0.09,
+        "c": 1.1
+    },
+    "pressure_2": {
+        "covariate": "tank_2_init_level",
+        "a": 0.09,
+        "c": 1.0
+    },
+    "demand_9": {
+        "covariate": "reservoir_9_base_head",
+        "a": 0.09,
+        "c": 1.0
+    },
+    "demand_2": {
+        "covariate": "tank_2_init_level",
+        "a": 0.09,
+        "c": 1.0
+    },
+    "flowrate_10": {
+        "covariate": "pipe_10_diameter",
+        "a": 0.09,
+        "c": 1.0
+    },
+    "flowrate_11": {
+        "covariate": "pipe_11_diameter",
+        "a": 0.09,
+        "c": 1.1
+    },
+    "flowrate_12": {
+        "covariate": "pipe_12_diameter",
+        "a": 0.09,
+        "c": 1.2
+    },
+    "flowrate_21": {
+        "covariate": "pipe_21_diameter",
+        "a": 0.09,
+        "c": 1.1
+    },
+    "flowrate_22": {
+        "covariate": "pipe_22_diameter",
+        "a": 0.09,
+        "c": 1.2
+    },
+    "flowrate_31": {
+        "covariate": "pipe_31_diameter",
+        "a": 0.09,
+        "c": 1.1
+    },
+    "flowrate_110": {
+        "covariate": "pipe_110_diameter",
+        "a": 0.09,
+        "c": 1.0
+    },
+    "flowrate_111": {
+        "covariate": "pipe_111_diameter",
+        "a": 0.09,
+        "c": 1.1
+    },
+    "flowrate_112": {
+        "covariate": "pipe_112_diameter",
+        "a": 0.09,
+        "c": 1.2
+    },
+    "flowrate_113": {
+        "covariate": "pipe_113_diameter",
+        "a": 0.09,
+        "c": 1.3
+    },
+    "flowrate_121": {
+        "covariate": "pipe_121_diameter",
+        "a": 0.09,
+        "c": 1.1
+    },
+    "flowrate_122": {
+        "covariate": "pipe_122_diameter",
+        "a": 0.09,
+        "c": 1.2
+    },
+    "flowrate_9": {
+        "covariate": "pump_9_setting",
+        "a": 0.09,
+        "c": 1.0
+    },
+    "velocity_10": {
+        "covariate": "pipe_10_roughness",
+        "a": 0.1,
+        "c": 1.0
+    },
+    "velocity_11": {
+        "covariate": "pipe_11_roughness",
+        "a": 0.1,
+        "c": 1.02
+    },
+    "velocity_12": {
+        "covariate": "pipe_12_roughness",
+        "a": 0.1,
+        "c": 1.04
+    },
+    "velocity_21": {
+        "covariate": "pipe_21_roughness",
+        "a": 0.1,
+        "c": 1.02
+    },
+    "velocity_22": {
+        "covariate": "pipe_22_roughness",
+        "a": 0.1,
+        "c": 1.04
+    },
+    "velocity_31": {
+        "covariate": "pipe_31_roughness",
+        "a": 0.1,
+        "c": 1.02
+    },
+    "velocity_110": {
+        "covariate": "pipe_110_roughness",
+        "a": 0.1,
+        "c": 1.0
+    },
+    "velocity_111": {
+        "covariate": "pipe_111_roughness",
+        "a": 0.1,
+        "c": 1.02
+    },
+    "velocity_112": {
+        "covariate": "pipe_112_roughness",
+        "a": 0.1,
+        "c": 1.04
+    },
+    "velocity_113": {
+        "covariate": "pipe_113_roughness",
+        "a": 0.1,
+        "c": 1.06
+    },
+    "velocity_121": {
+        "covariate": "pipe_121_roughness",
+        "a": 0.1,
+        "c": 1.02
+    },
+    "velocity_122": {
+        "covariate": "pipe_122_roughness",
+        "a": 0.1,
+        "c": 1.04
+    }
+}

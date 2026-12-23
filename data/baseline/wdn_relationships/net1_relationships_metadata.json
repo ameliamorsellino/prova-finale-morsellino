@@ -1,0 +1,21 @@
+{
+  "network": "Net1",
+  "wntr_version": "1.5.0",
+  "numpy_version": "2.5.5",
+  "inp_sha256": "607510a01287d60d27b280a39df31a001363175a438a5de1b39e749cec6ddbc8",
+  "baseline_file": "data/baseline/net1_baseline.npz",
+  "baseline_sha256": "c973ac5b7f89eece75beb25625a8e405be2eae5794a35eeb9d3250545448ad54",
+  "covariates": 36,
+  "zero_base_covariates": 1,
+  "candidate_targets_mapped": 37,
+  "mathematical_tests": 111,
+  "covariates_sha256": "222f0415a881e31adad7f8de52b9d20076a92bd36ed3469e4f649ed514c0eadf",
+  "target_mapping_sha256": "f982762d9acaae1fe71a6e61bca8d5243c940fd3f6b1798e6fdc88c0945751a4",
+  "junction_base_demand": "sum of static base demands across categories",
+  "pump_setting": "static base speed multiplier",
+  "zero_baseline_covariate_encoding": "dimensionless event factors",
+  "identifier_coefficient": "last digit when present; sum of character codepoints mod 10 otherwise",
+  "secondary_selection": "primary followed by first nonzero covariates in catalog order, legacy policy",
+  "headloss_model": "H-W",
+  "interpretation": "semi-synthetic benchmark only; static parameters read, no hydraulic interventions applied"
+}

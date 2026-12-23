@@ -1,0 +1,13 @@
+target_name,total_pairs,accepted_pairs,rejected_pairs,accepted_tasks,acceptance_rate
+pressure_35,48,48,0,96,1.0
+pressure_195,48,48,0,96,1.0
+pressure_205,48,48,0,96,1.0
+pressure_1,48,32,16,64,0.6666666666666666
+demand_Lake,48,0,48,0,0.0
+demand_3,48,41,7,82,0.8541666666666666
+flowrate_299,48,48,0,96,1.0
+flowrate_204,48,48,0,96,1.0
+flowrate_335,48,32,16,64,0.6666666666666666
+velocity_50,48,48,0,96,1.0
+velocity_133,48,48,0,96,1.0
+velocity_237,48,48,0,96,1.0

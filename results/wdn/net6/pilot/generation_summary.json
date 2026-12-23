@@ -1,0 +1,16 @@
+{
+  "network": "Net6",
+  "mode": "pilot",
+  "expected_pairs": 32,
+  "processed_pairs": 32,
+  "accepted_pairs": 30,
+  "rejected_pairs": 2,
+  "accepted_tasks": 60,
+  "rejected_tasks": 4,
+  "acceptance_rate": 0.9375,
+  "new_pairs": 32,
+  "skipped_pairs": 0,
+  "complete": true,
+  "interrupted": false,
+  "elapsed_seconds": 0.2510100939980475
+}

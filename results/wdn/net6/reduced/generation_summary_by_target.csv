@@ -1,0 +1,13 @@
+target_name,total_pairs,accepted_pairs,rejected_pairs,accepted_tasks,acceptance_rate
+pressure_JUNCTION-2153,48,48,0,96,1.0
+pressure_JUNCTION-196,48,48,0,96,1.0
+pressure_JUNCTION-2001,48,48,0,96,1.0
+pressure_TANK-3345,48,41,7,82,0.8541666666666666
+demand_RESERVOIR-3323,48,32,16,64,0.6666666666666666
+demand_TANK-3342,48,41,7,82,0.8541666666666666
+flowrate_LINK-1960,48,48,0,96,1.0
+flowrate_LINK-3099,48,48,0,96,1.0
+flowrate_PUMP-3882,48,32,16,64,0.6666666666666666
+velocity_LINK-2409,48,48,0,96,1.0
+velocity_LINK-3193,48,48,0,96,1.0
+velocity_LINK-3354,48,48,0,96,1.0
